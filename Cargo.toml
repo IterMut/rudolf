@@ -1,7 +1,12 @@
 [package]
 name = "rudolf"
+description = "A Rust library for working on RDF."
 version = "0.1.0"
+authors = [
+        "Soc Virnyl Estela <socvirnyl.estela@gmail.com>"
+]
 edition = "2021"
+license = "MPL-2.0"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
