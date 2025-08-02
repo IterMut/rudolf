@@ -1,7 +1,10 @@
 pub fn add(left: usize, right: usize) -> usize {
     left + right
 }
-
+fn dead() 
+{
+let s = 0;
+}
 #[cfg(test)]
 mod tests {
     use super::*;
